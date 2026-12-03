@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>طريقة الرافعي في التأليف والبحث (1) — مازن الطاهر</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111111'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23F7F5F0' font-family='serif'%3E%D9%85%3C/text%3E%3C/svg%3E">
+<style>
+:root{--ink:#111111;--paper:#F7F5F0;--paper2:#FFFFFF;--muted:#6B675F;--line:#DDD8CE;--soft:#EFECE5}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:400;line-height:1.9;font-size:16.5px}
+h1,h2,h3{font-family:'Amiri',serif;font-weight:700;line-height:1.5}
+a{color:var(--ink)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;background:rgba(247,245,240,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:50}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none}
+.mark{width:38px;height:38px;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:center;font-family:'Amiri',serif;font-size:22px;line-height:1;padding-top:4px}
+.brand span{font-family:'Amiri',serif;font-weight:700;font-size:20px}
+.nav nav{display:flex;gap:26px}
+.nav nav a{text-decoration:none;font-size:15px;color:var(--muted)}
+.nav nav a:hover{color:var(--ink)}
+@media(max-width:640px){.nav nav{gap:16px}}
+footer{padding:28px 0 36px;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:70px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:760px){.cards{grid-template-columns:1fr}}
+a.card{display:block;background:var(--paper2);border:1px solid var(--line);padding:26px 26px 22px;text-decoration:none}
+a.card:hover{border-color:var(--ink)}
+.card .tag{display:inline-block;background:var(--ink);color:var(--paper);font-size:12.5px;padding:2px 12px;margin-bottom:12px}
+.card h3{font-size:22px;margin-bottom:6px}
+.card p{color:#3B382F;font-size:15.5px}
+.sec-head{margin:56px 0 30px}
+.sec-head h2{font-size:34px}
+.sec-head p{color:var(--muted);margin-top:4px}
+.page-head{padding:64px 0 10px}
+.page-head h1{font-size:44px}
+.page-head p{color:var(--muted);margin-top:6px}
+.art-head{padding:64px 0 26px;border-bottom:1px solid var(--line);margin-bottom:34px}
+.art-head .tag{display:inline-block;background:var(--ink);color:var(--paper);font-size:13px;padding:2px 14px;margin-bottom:14px}
+.art-head h1{font-size:40px;line-height:1.5}
+.art-head .byline{color:var(--muted);margin-top:8px;font-size:15px}
+.art-body{max-width:820px}
+.art-body p{margin-bottom:18px;font-size:17px;line-height:2.05;color:#211F1B}
+.art-body h3{font-size:25px;margin:36px 0 14px}
+.art-body .lead{font-size:19px}
+.art-body .basmala{text-align:center;font-family:'Amiri',serif;font-size:20px}
+.art-body .caption{text-align:center;color:var(--muted);font-size:14.5px}
+.art-body .quote{font-family:'Amiri',serif;font-size:21px;text-align:center;padding:10px 20px}
+.art-body .src{text-align:center;color:var(--muted);font-size:15px;margin-top:-10px}
+.art-body ul{margin:0 0 18px;padding-inline-start:22px}
+.art-body li{font-size:16.5px;line-height:1.95;color:#211F1B;margin-bottom:6px}
+.art-body .meta-line{margin-bottom:6px;font-size:16.5px}
+.art-body .fn-inline{font-size:14.5px;color:var(--muted)}
+.footnotes{max-width:820px;margin-top:44px;border-top:1px solid var(--line);padding-top:20px}
+.footnotes h3{font-size:22px;margin-bottom:12px}
+.footnotes li{font-size:15px;color:#3B382F;margin-bottom:6px}
+.footnotes ol{padding-inline-start:22px}
+sup a{text-decoration:none;font-weight:700}
+.backlinks{max-width:820px;margin-top:46px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 24px;text-decoration:none;font-size:15.5px;border:1px solid var(--ink)}
+.btn.dark{background:var(--ink);color:var(--paper)}
+.btn:hover{opacity:.85}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="../index.html"><span class="mark">م</span><span>مازن الطاهر</span></a>
+    <nav>
+      <a href="../index.html">الرئيسة</a>
+      <a href="../articles.html">كل المقالات</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="art-head">
+    <span class="tag">مقالة</span>
+    <h1>طريقة الرافعي في التأليف والبحث (1)</h1>
+    <div class="byline">مازن الطاهر</div>
+  </div>
+  <div class="art-body">
+<p>وصف العريان في "حياة الرافعي" طريقته في كتابة مقالاته، لكنه ذكر أنه لم يتهيأ له أن يشهده "حين يؤلف في موضوع من موضوعات العلم، مما يقوم على التتبع، والاستقراء، وتقليب الصحائف، وبعث الدفائن، والارتفاق إلى الكتب، والاستعانة بما انتهى إليه السابقون، من حقائق العلم، ونتائج البحث والروية، ثم التهدي من ذلك إلى رأي، ينتهي بمقدماته إلى نتيجة".</p>
+<p>وكانت قراءته للجزء الأول من "تاريخ آداب العرب" دافعة له للتساؤل: "أين ومتى اجتمع لمؤلفه هذا القدر من المعارف في شئون العرب والعربية، فألف بين أشتاتها في هذا الكتاب؟".</p>
+<p>وظل السؤال قائمًا في نفسه زمنًا، وما يزال يقع على متفرقات من مطالعاته في الأدب القديم - ينسي آخرها أولها من تباعد الزمان بينها، كما قال - وكلها مما اجتمع للرافعي في كتابه.</p>
+<p>قال: "وكان ذلك يزيدني عجبًا وحيرة، وهممت أن أسأل الرافعي مرة، ولكني لم أفعل، وهممت أن أعرف بنفسي، فلم أبلغ، ثم عزوت ذلك إلى ذاكرة الرافعي، وسرعة حفظه، وقلت: متفرقات قد عرفها في سنين متباعدة فوعتها حافظته، فلما هم أن يؤلف كتابه، أمدته الذاكرة بما وعت منها، وكان مستحيلًا عليه أن يجمعها، لو لم تجتمع له من ذات نفسها. واطمأننت إلى هذا الاستنتاج، ونسبت إليه عدم ذكر الرافعي للمراجع التي استعان بها في ذلك الكتاب؛ لأنه يروي عن ذاكرته! ثم قرأت له بحثه في «الرواية والرواة»؛ فإذا هو يتحدث عن أثر الحفظ في مؤلفات العلماء، وينادي بإحياء هذه السنة، سنة حفظ العلم، واستظهار كتبه؛ فتأكد لي ما رأيت، وكان وهمًا من الوهم، عرفت حقيقته فيما بعد…".</p>
+<p>كانت كتب المراجع العربية في بدايات القرن العشرين ليس لها فهارس تعين الباحث على التماس ما يريده منها - إلا كتب قليلة -، فكانت تلك المراجع للقراءة المجردة، لا للبحث والتنقيب العلمي.</p>
+<p>لذا كانت طريقة الرافعي التي اختطها لنفسه:</p>
+<p>أولا: ينتخب كل الكتب التي يعنيه أمرها فيما يمهد له من البحث، فيقرأها كلها قراءة درس؛ فينفضها نفضًا، بحيث لا يفوته منها معنًى يتصل بموضعه.</p>
+<p>"وإن أول ما كان يختار من ذلك: كتب التراجم.</p>
+<p>وطريقته في التحصيل من هذه الكتب: أن يقرأ الكتاب ما بين دفتيه، ثم يكتب له ملخصًا، يشمل أسماء أهل الفنون الأدبية، وامتياز كل منهم، مثل الشعراء، والخطباء، والكتاب، والرواة، ثم أسماء الكتب، وموضوعها، وفنون العلم، ومعارضات العلماء بعضهم لبعض، ثم الطرائف الأدبية، التي تشير إلى معنًى يتصل بشيء من موضوعه. وفي كتب التراجم من هذه الطرائف ما ليس في كتاب.</p>
+<p>وأستطيع أن أقول جازمًا: إن الرافعي اعتمد على كتب الطبقات والتراجم في الجمع لهذا الكتاب، أكثر مما اعتمد على الكتب الخالصة للأدب، وكان اتجاهه إلى ذلك سببًا في توفيقه إلى ما لم يوفق إليه غيره في موضوعه".</p>
+<p>ثانيا: يكتب لكل كتاب مما قرأ ملخصًا، يضم المجلدات الكثيرة في كراسة أو كراسات، يرجو أن تغنيه عن أصولها المطولة.</p>
+<p>ثالثا: يعود إلى الملخصات، فيرتب أجزاءها ترتيبًا يضم القريب إلى القريب، بحيث يجد طلبته عند النظرة الأولى من غير أن يتعب في تقليب الأوراق.</p>
+<p>رابعا: يزاوج بين ملخصات الكتب المختلفة، بضم الأشباه منها إلى الأشباه.</p>
+<p>خامسا: يكتب في الموضوع الذي قصد إليه.</p>
+<p>سادسا: يعود إلى المكتوب فيقرؤه قراءة الباحث: يزاوج بين رأي ورأي، ليخرج منهما إلى رأي ثالث، وتجتمع له من ذلك المقدمات، التي تبلغ به النتيجة.</p>
+<p>سابعا: التهذيب والصقل الفني، من صناعة البيان، وتحكيك الألفاظ، وتجميل المعاني، وتزيين الأسلوب.</p>
+<p>هذه سبع مراحل بين البدء والنهاية، ثم يخرج الكتاب لقارئه، ليسائل نفسه في عجب: أين، ومتى اجتمع لمؤلفه ذلك القدر من المعارف في شئون العرب والعربية، فألف بين أشتاتها في هذا الكتاب؟</p>
+  </div>
+  <div class="footnotes"><h3>حواشٍ</h3><ol><li id="fn-1">بتصرف واختصار من مقدمة الطبعة الأولى للجزء الثالث من تاريخ آداب العرب، بقلم محمد سعيد العريان.</li></ol></div>
+  <div class="backlinks">
+    <a class="btn dark" href="../articles.html">كل المقالات</a>
+    <a class="btn" href="../index.html">الرئيسة</a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">مازن الطاهر — Mazin Altaher © 2026 · الجيزة، مصر</div>
+</footer>
+</body>
+</html>
