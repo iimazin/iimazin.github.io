@@ -117,6 +117,11 @@ section + section{border-top:1px solid var(--line)}
 .contact-box .btn.dark{background:var(--paper);color:var(--ink)}
 .contact-box .btn.light{color:var(--paper)}
 footer{padding:28px 0 36px;text-align:center;color:var(--muted);font-size:14px}
+
+a.card{display:block;text-decoration:none}
+a.card:hover{border-color:var(--ink)}
+.all-link{text-align:center;margin-top:22px}
+.all-link a{font-weight:600;text-decoration:none;border-bottom:2px solid var(--ink);padding-bottom:2px}
 </style>
 </head>
 <body>
@@ -126,7 +131,7 @@ footer{padding:28px 0 36px;text-align:center;color:var(--muted);font-size:14px}
     <a class="brand" href="#"><span class="mark">م</span><span>مازن الطاهر</span></a>
     <nav>
       <a href="#works">أعمالي الكتابية</a>
-      <a href="#articles">مقالاتي</a>
+      <a href="articles.html">مقالاتي</a>
       <a href="#services">خدماتي</a>
       <a href="#experience">خبراتي</a>
       <a href="#contact">تواصل</a>
@@ -216,12 +221,13 @@ footer{padding:28px 0 36px;text-align:center;color:var(--muted);font-size:14px}
       <p>قسم حيّ يضم مقالاتي وكتاباتي، ويُحدّث تباعًا.</p>
     </div>
     <div class="cards">
-      <div class="card"><h3>تحقيق نسبة صورة تُنسب للأستاذ محمود شاكر</h3><p>تحقيق في نسبة صورة متداولة للأستاذ محمود شاكر وتوثيقها.</p></div>
-      <div class="card"><h3>تاريخ الحروف العربية</h3><p>عرض لتاريخ الحروف العربية ونشأتها وتطورها.</p></div>
-      <div class="card"><h3>طريقة الرافعي في التأليف والبحث</h3><p>دراسة لمنهج مصطفى صادق الرافعي في تأليفه وبحثه.</p></div>
-      <div class="card"><h3>أفكار حول القراءة</h3><p>خواطر وأفكار في القراءة وبناء عاداتها.</p></div>
-      <div class="card"><h3>تعريفات كتب</h3><p>تعريفات موجزة بكتب مختارة وبيان موضوعاتها وقيمتها لقارئها.</p></div>
+      <a class="card" href="articles/shaker.html"><h3>تحقيق نسبة صورة تُنسب للأستاذ محمود شاكر</h3><p>تحقيق في نسبة صورة متداولة للأستاذ محمود شاكر وتوثيقها.</p></a>
+      <a class="card" href="articles/huruf.html"><h3>تاريخ الحروف العربية</h3><p>عرض لتاريخ الحروف العربية ونشأتها وتطورها.</p></a>
+      <a class="card" href="articles/rafei.html"><h3>طريقة الرافعي في التأليف والبحث</h3><p>دراسة لمنهج مصطفى صادق الرافعي في تأليفه وبحثه.</p></a>
+      <a class="card" href="articles/qiraa.html"><h3>أفكار حول القراءة</h3><p>خواطر وأفكار في القراءة وبناء عاداتها.</p></a>
+      <a class="card" href="articles.html"><h3>تعريفات كتب</h3><p>تعريفات موجزة بكتب مختارة وبيان موضوعاتها وقيمتها لقارئها.</p></a>
     </div>
+    <p class="all-link"><a href="articles.html">كل المقالات ←</a></p>
     <div class="note">إضافة إلى مقالات أخرى وكتابات متنوعة وملخصات، تُنشر هنا تباعًا.</div>
   </div>
 </section>
