@@ -165,8 +165,15 @@ a.card:hover{border-color:var(--ink)}
   ]
 }
 </script>
-<style>@media(max-width:720px){.contact-box{padding:36px 16px}.contact-form{max-width:100%}}</style></head>
+<style>@media(max-width:720px){.contact-box{padding:36px 16px}.contact-form{max-width:100%}}</style><style>
+.skip-link{position:absolute;top:-60px;inset-inline-start:14px;z-index:300;background:var(--ink);color:var(--paper);padding:10px 20px;text-decoration:none;font-size:15px}
+.skip-link:focus{top:10px;color:var(--paper)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.contact-box :focus-visible{outline-color:var(--paper)}
+</style>
+</head>
 <body>
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
 
 <header>
   <div class="wrap nav">
@@ -183,7 +190,7 @@ a.card:hover{border-color:var(--ink)}
   </div>
 </header>
 
-<div class="hero">
+<div class="hero" id="main" tabindex="-1">
   <div class="wrap">
     <div class="kicker">الجيزة — مصر</div>
     <img class="hero-logo" src="logo.svg" alt="مازن الطاهر بخط عربي">

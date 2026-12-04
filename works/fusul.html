@@ -40,8 +40,15 @@ footer{padding:28px 0 36px;text-align:center;color:var(--muted);font-size:14px;b
 .btn.dark{background:var(--ink);color:var(--paper)}
 .btn:hover{opacity:.85}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}</style>
+<style>
+.skip-link{position:absolute;top:-60px;inset-inline-start:14px;z-index:300;background:var(--ink);color:var(--paper);padding:10px 20px;text-decoration:none;font-size:15px}
+.skip-link:focus{top:10px;color:var(--paper)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.contact-box :focus-visible{outline-color:var(--paper)}
+</style>
 </head>
 <body>
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
 <header>
   <div class="wrap nav">
     <a class="brand" href="../index.html"><img class="logo-mark" src="../logo-small.svg" alt=""><span class="sr-only">مازن الطاهر</span></a>
@@ -56,7 +63,7 @@ footer{padding:28px 0 36px;text-align:center;color:var(--muted);font-size:14px;b
     </nav>
   </div>
 </header>
-<div class="wrap">
+<div class="wrap" id="main" tabindex="-1">
   <div class="art-head">
     <span class="tag">إعداد (بالاشتراك)</span>
     <h1>فصول من العلوم الإنسانية</h1>

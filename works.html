@@ -57,8 +57,15 @@ a.card:hover{border-color:var(--ink)}
 <meta name="twitter:title" content="أعمالي الكتابية — مازن الطاهر">
 <meta name="twitter:description" content="كتب وتقارير وكتابات إدارية ومحتوى كتبته للعملاء والمنصات، في صفحة واحدة جامعة.">
 <meta name="twitter:image" content="https://iimazin.github.io/og-image.svg">
+<style>
+.skip-link{position:absolute;top:-60px;inset-inline-start:14px;z-index:300;background:var(--ink);color:var(--paper);padding:10px 20px;text-decoration:none;font-size:15px}
+.skip-link:focus{top:10px;color:var(--paper)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.contact-box :focus-visible{outline-color:var(--paper)}
+</style>
 </head>
 <body>
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
 <header>
   <div class="wrap nav">
     <a class="brand" href="index.html"><img class="logo-mark" src="logo-small.svg" alt=""><span class="sr-only">مازن الطاهر</span></a>
@@ -74,7 +81,7 @@ a.card:hover{border-color:var(--ink)}
   </div>
 </header>
 
-<div class="wrap">
+<div class="wrap" id="main" tabindex="-1">
   <div class="page-head">
     <h1>أعمالي الكتابية</h1>
     <p>كتب وتقارير وكتابات إدارية ومحتوى كتبته للعملاء والمنصات، في صفحة واحدة جامعة.</p>
