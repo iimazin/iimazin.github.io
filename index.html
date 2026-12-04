@@ -28,7 +28,7 @@ a{color:var(--ink)}
 header{position:sticky;top:0;background:rgba(247,245,240,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:50}
 .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
 .brand{display:flex;align-items:center;gap:11px;text-decoration:none}
-.mark{width:38px;height:38px;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:center;font-family:'Amiri',serif;font-size:22px;line-height:1;padding-top:4px}
+.mark{width:38px;height:38px;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:center;font-family:'Amiri',serif;font-size:22px;line-height:1;padding-top:4px}.logo-mark{height:48px;width:auto;display:block}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.hero-logo{width:215px;max-width:62vw;height:auto;display:block;margin:6px 0 16px}
 .brand span{font-family:'Amiri',serif;font-weight:700;font-size:20px}
 .nav nav{display:flex;gap:26px}
 .nav nav a{text-decoration:none;font-size:15px;color:var(--muted)}
@@ -169,7 +169,7 @@ a.card:hover{border-color:var(--ink)}
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#"><span class="mark">م</span><span>مازن الطاهر</span></a>
+    <a class="brand" href="#"><img class="logo-mark" src="logo.svg" alt="مازن الطاهر"><span class="sr-only">مازن الطاهر</span></a>
     <nav>
       <a href="works.html">أعمالي الكتابية</a>
       <a href="articles.html">مقالاتي</a>
@@ -183,6 +183,7 @@ a.card:hover{border-color:var(--ink)}
 <div class="hero">
   <div class="wrap">
     <div class="kicker">الجيزة — مصر</div>
+    <img class="hero-logo" src="logo.svg" alt="مازن الطاهر بخط عربي">
     <h1>مازن الطاهر</h1>
     <div class="role">مدير نجاح العملاء | كاتب ومحرِّر ومدير مشاريع</div>
     <p class="intro">مدير نجاح العملاء في شركة مسارات، والمدير العام لمبادرة صفوة الثقافية، أدرس دعم القرار وبحوث العمليات بكلية الحاسبات والذكاء الاصطناعي — جامعة القاهرة. أكتب وأحرّر منذ أكثر من سبع سنوات، وأبني برامج تعليمية وثقافية وأدير فرقها ومشروعاتها.</p>
@@ -268,9 +269,9 @@ a.card:hover{border-color:var(--ink)}
       <a class="card" href="articles/rafei.html"><h3>طريقة الرافعي في التأليف والبحث</h3><p>دراسة لمنهج مصطفى صادق الرافعي في تأليفه وبحثه.</p></a>
       <a class="card" href="articles/qiraa.html"><h3>أفكار حول القراءة</h3><p>خواطر وأفكار في القراءة وبناء عاداتها.</p></a>
       <a class="card" href="articles.html"><h3>تعريفات كتب</h3><p>تعريفات موجزة بكتب مختارة وبيان موضوعاتها وقيمتها لقارئها.</p></a>
+      <a class="card" href="articles/shiir.html"><h3>قراءة الشعر</h3><p>كيف بدأت قراءة الشعر وتعلّمه؟ بدايات ومختارات وطريق للمتأدبين.</p></a>
     </div>
     <p class="all-link"><a href="articles.html">كل المقالات ←</a></p>
-    <div class="note">إضافة إلى مقالات أخرى وكتابات متنوعة وملخصات، تُنشر هنا تباعًا.</div>
   </div>
 </section>
 
