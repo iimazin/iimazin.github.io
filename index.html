@@ -233,6 +233,20 @@ html[data-theme="dark"] .theme-toggle{display:none}
 .site-search input{flex:1;min-width:0;min-height:44px;padding:8px 14px;background:var(--paper2);border:1px solid var(--line);border-radius:8px;color:var(--ink);font-family:inherit;font-size:16px}
 .site-search button{flex:none;min-height:44px;padding:8px 22px;background:var(--ink);color:var(--paper);border:1px solid var(--ink);border-radius:8px;cursor:pointer;font-family:inherit;font-size:15px}
 </style>
+<style>
+.foot-brand{display:flex;flex-direction:column;align-items:center;gap:13px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 0 20px;margin-bottom:16px;text-align:center}
+.foot-logo{height:64px;width:auto;display:block}
+.foot-logo-dark{display:none}
+html[data-theme="dark"] .foot-logo{display:none}
+html[data-theme="dark"] .foot-logo-dark{display:block;height:64px;width:auto}
+.foot-line{margin:0;font-size:17px;font-weight:700;color:var(--ink);line-height:1.7}
+.foot-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.foot-brand .btn{display:inline-block;padding:11px 26px;text-decoration:none;font-size:15.5px;border:1px solid var(--ink)}
+.foot-brand .btn.dark{background:var(--ink);color:var(--paper)}
+.foot-brand .btn.light{background:transparent;color:var(--ink)}
+.foot-brand .btn:hover{opacity:.85}
+@media print{.foot-brand{display:none!important}}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
@@ -482,7 +496,12 @@ html[data-theme="dark"] .theme-toggle{display:none}
 </section>
 
 <footer>
-  <div class="wrap">مازن الطاهر — Mazin Altaher © 2026 · الجيزة، مصر · <a href="feed.xml">خلاصة RSS</a></div>
+  <div class="wrap"><div class="foot-brand">
+<img class="foot-logo" src="logo-small.svg" alt="مازن الطاهر"><img class="foot-logo-dark" src="logo-small-dark.svg" alt="" aria-hidden="true">
+<p class="foot-line">مدير نجاح العملاء | كاتب ومحرِّر ومدير مشاريع</p>
+<div class="foot-actions"><a class="btn dark" href="contact.html">تواصل معي</a><a class="btn light" href="links.html">الاشتراك في النشرة</a></div>
+</div>
+مازن الطاهر — Mazin Altaher © 2026 · الجيزة، مصر · <a href="feed.xml">خلاصة RSS</a></div>
 </footer>
 
 <script data-goatcounter="https://iimazin.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
