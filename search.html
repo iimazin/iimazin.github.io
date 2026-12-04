@@ -10,6 +10,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="manifest" href="manifest.json">
+<meta name="robots" content="noindex, follow">
 <style>
 :root{--ink:#111111;--paper:#F7F5F0;--paper2:#FFFFFF;--muted:#6B675F;--line:#DDD8CE;--soft:#EFECE5}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -174,12 +176,12 @@ function run(q){
   q=(q||'').trim();
   if(!q){count.hidden=true;empty.hidden=true;return}
   var nq=norm(q);
-  var titleHits=[],bodyHits=[];
+  var titleHits=[],secTitleHits=[],secBodyHits=[],bodyHits=[];
   for(var i=0;i<INDEX.length;i++){var e=INDEX[i];
-    if(norm(e.t).indexOf(nq)>=0){titleHits.push(e)}
-    else if(norm(e.x).indexOf(nq)>=0){bodyHits.push(e)}
+    if(norm(e.t).indexOf(nq)>=0){(e.sec?secTitleHits:titleHits).push(e)}
+    else if(norm(e.x).indexOf(nq)>=0){(e.sec?secBodyHits:bodyHits).push(e)}
   }
-  var all=titleHits.concat(bodyHits);
+  var all=titleHits.concat(secTitleHits,secBodyHits,bodyHits);
   count.hidden=false;count.textContent='عدد النتائج: '+all.length;
   empty.hidden=all.length>0;
   for(var k=0;k<all.length;k++){var e2=all[k];
