@@ -56,7 +56,11 @@ footer{padding:28px 0 36px;text-align:center;color:var(--muted);font-size:14px;b
 footer a{color:inherit}
 html[data-theme="dark"]{--ink:#F0EDE6;--paper:#161513;--paper2:#1F1D1A;--muted:#B8B2A6;--line:#3A372F;--soft:#26231F}
 html[data-theme="dark"] header{background:rgba(22,21,19,.94)}
-html[data-theme="dark"] .logo-mark,html[data-theme="dark"] .hero-logo,html[data-theme="dark"] .links-logo{background:#F7F5F0;border-radius:10px;padding:4px 7px}
+.logo-mark-dark,.hero-logo-dark,.links-logo-dark{display:none}
+html[data-theme="dark"] .logo-mark,html[data-theme="dark"] .hero-logo,html[data-theme="dark"] .links-logo{display:none}
+html[data-theme="dark"] .logo-mark-dark{display:block;height:48px;width:auto}
+html[data-theme="dark"] .hero-logo-dark{display:block;width:215px;max-width:62vw;height:auto;margin:6px 0 16px}
+html[data-theme="dark"] .links-logo-dark{display:block;height:104px;width:auto;margin:0 auto 12px}
 html[data-theme="dark"] .art-body p,html[data-theme="dark"] .art-body li{color:#F0EDE6}
 html[data-theme="dark"] .card p,html[data-theme="dark"] .card ul li,html[data-theme="dark"] .footnotes li,html[data-theme="dark"] .job p,html[data-theme="dark"] .subjob p,html[data-theme="dark"] .note{color:#D9D4C9}
 html[data-theme="dark"] .read-time,html[data-theme="dark"] .rt{color:#B8B2A6}
@@ -77,7 +81,8 @@ html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"] .formkit-powered-by
 @media print{
 html[data-theme="dark"]{--ink:#111111;--paper:#FFFFFF;--paper2:#FFFFFF;--muted:#6B675F;--line:#DDD8CE;--soft:#EFECE5}
 html[data-theme="dark"] header{background:#fff}
-html[data-theme="dark"] .logo-mark,html[data-theme="dark"] .hero-logo,html[data-theme="dark"] .links-logo{background:transparent;padding:0}
+html[data-theme="dark"] .logo-mark,html[data-theme="dark"] .hero-logo,html[data-theme="dark"] .links-logo{display:block}
+html[data-theme="dark"] .logo-mark-dark,html[data-theme="dark"] .hero-logo-dark,html[data-theme="dark"] .links-logo-dark{display:none}
 html[data-theme="dark"] .theme-toggle{display:none}
 }
 </style>
@@ -96,7 +101,7 @@ html[data-theme="dark"] .theme-toggle{display:none}
 <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="../index.html"><img class="logo-mark" src="../logo-small.svg" alt=""><span>مازن الطاهر</span></a>
+    <a class="brand" href="../index.html"><img class="logo-mark" src="../logo-small.svg" alt=""><img class="logo-mark-dark" src="../logo-small-dark.svg" alt="" aria-hidden="true"><span>مازن الطاهر</span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="القائمة">&#9776;</button>
     <nav id="site-nav">
       <a href="../index.html">الصفحة الرئيسة</a>
