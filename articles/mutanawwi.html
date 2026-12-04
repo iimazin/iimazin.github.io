@@ -24,7 +24,8 @@ header{position:sticky;top:0;background:rgba(247,245,240,.94);backdrop-filter:bl
 .nav nav{display:flex;gap:26px}
 .nav nav a{text-decoration:none;font-size:15px;color:var(--muted)}
 .nav nav a:hover{color:var(--ink)}
-@media(max-width:640px){.nav nav{gap:16px}}
+.menu-btn{display:none;background:none;border:0;cursor:pointer;color:var(--ink);font-size:25px;line-height:1;width:44px;height:44px;align-items:center;justify-content:center;padding:0}
+@media(max-width:640px){.menu-btn{display:flex}.nav{flex-wrap:wrap;height:auto;min-height:64px}.nav nav{display:none;width:100%;flex-direction:column;gap:0;padding:4px 0 12px}.nav nav.open{display:flex}.nav nav a{padding:9px 2px;font-size:16px;border-top:1px solid var(--line)}}
 footer{padding:28px 0 36px;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:70px}
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 @media(max-width:760px){.cards{grid-template-columns:1fr}}
@@ -95,7 +96,8 @@ sup a{text-decoration:none;font-weight:700}
 <header>
   <div class="wrap nav">
     <a class="brand" href="../index.html"><img class="logo-mark" src="../logo.svg" alt=""><span>مازن الطاهر</span></a>
-    <nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="القائمة">&#9776;</button>
+    <nav id="site-nav">
       <a href="../index.html">الصفحة الرئيسة</a>
       <a href="../works.html">أعمالي الكتابية</a>
       <a href="../articles.html">مقالاتي</a>
@@ -137,5 +139,8 @@ sup a{text-decoration:none;font-weight:700}
 </footer>
 <script>document.querySelectorAll('.copy-link').forEach(function(b){b.addEventListener('click',function(){var u=b.getAttribute('data-url');function done(){b.textContent='تم النسخ ✓';setTimeout(function(){b.textContent='نسخ الرابط'},2000)}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(done).catch(function(){fallback()})}else{fallback()}function fallback(){var ta=document.createElement('textarea');ta.value=u;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){}document.body.removeChild(ta)}})});</script>
 <script data-goatcounter="https://iimazin.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+(function(){var b=document.querySelector('.menu-btn'),n=document.getElementById('site-nav');if(!b||!n){return}b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');b.innerHTML=o?'&#10005;':'&#9776;';});n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.innerHTML='&#9776;';}});})();
+</script>
 </body>
 </html>
