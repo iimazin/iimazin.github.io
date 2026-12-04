@@ -167,10 +167,15 @@ html[data-theme="dark"] .theme-toggle{display:none}
 .site-search button{flex:none;min-height:44px;padding:8px 22px;background:var(--ink);color:var(--paper);border:1px solid var(--ink);border-radius:8px;cursor:pointer;font-family:inherit;font-size:15px}
 .read-progress{position:fixed;top:0;right:0;height:3px;width:0;background:var(--ink);z-index:200;pointer-events:none}
 @media print{.read-progress{display:none!important}}
+.to-top{position:fixed;bottom:20px;left:20px;width:48px;height:48px;border-radius:50%;background:var(--paper2);color:var(--ink);border:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.18);font-size:20px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0 0 2px;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .25s ease,transform .25s ease,visibility .25s;z-index:150}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{border-color:var(--ink)}
+@media print{.to-top{display:none!important}}
 </style>
 </head>
 <body>
 <div class="read-progress" id="read-progress" aria-hidden="true"></div>
+<button class="to-top" id="to-top" type="button" aria-label="العودة إلى الأعلى">&#8593;</button>
 <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
 <header>
   <div class="wrap nav">
@@ -364,7 +369,7 @@ html[data-theme="dark"] .theme-toggle{display:none}
 </script>
 <script>(function(){var b=document.querySelector('.theme-toggle');if(!b){return}function s(){var d=document.documentElement.dataset.theme==='dark';b.textContent=d?'☀':'☾';var l=d?'الوضع الفاتح':'الوضع الداكن';b.setAttribute('aria-label',l);b.title=l;var m=document.querySelector('meta[name="theme-color"]');if(m){m.setAttribute('content',d?'#161513':'#F7F5F0')}}b.addEventListener('click',function(){var n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}s()});s()})();</script>
 <script>(function(){var t=document.querySelector('.search-toggle'),f=document.getElementById('site-search');if(!t||!f){return}function shut(){f.classList.remove('open');t.setAttribute('aria-expanded','false')}t.addEventListener('click',function(){var o=f.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');if(o){var i=f.querySelector('input');if(i){i.focus()}}});document.addEventListener('keydown',function(e){if((e.key==='Escape'||e.key==='Esc')&&f.classList.contains('open')){shut();t.focus()}});})();</script>
-<script>(function(){var bar=document.getElementById('read-progress');if(!bar){return}function upd(){var h=document.documentElement;var max=h.scrollHeight-window.innerHeight;var y=window.scrollY||h.scrollTop||0;var p=max>0?y/max:0;if(p>1){p=1}if(p<0){p=0}bar.style.width=(p*100)+'%'}window.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd()})();</script>
+<script>(function(){var bar=document.getElementById('read-progress');if(!bar){return}var btn=document.getElementById('to-top');function upd(){var h=document.documentElement;var max=h.scrollHeight-window.innerHeight;var y=window.scrollY||h.scrollTop||0;var p=max>0?y/max:0;if(p>1){p=1}if(p<0){p=0}bar.style.width=(p*100)+'%';if(btn){if(y>600){btn.classList.add('show')}else{btn.classList.remove('show')}}}if(btn){btn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})})}window.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd()})();</script>
 <script>(function(){document.addEventListener('keydown',function(e){if(e.key!=='/'||e.ctrlKey||e.metaKey||e.altKey)return;var t=e.target;if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.tagName==='SELECT'||t.isContentEditable))return;e.preventDefault();var sq=document.getElementById('sq');if(sq){sq.focus();return}var f=document.getElementById('site-search');if(f){if(!f.classList.contains('open')){var b=document.querySelector('.search-toggle');if(b)b.click()}var i=f.querySelector('input');if(i)i.focus();return}var bf=document.querySelector('form[action$="search.html"] input[type="text"]');if(bf)bf.focus()});})();</script>
 </body>
 </html>
