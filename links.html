@@ -99,11 +99,25 @@ html[data-theme="dark"] .logo-mark,html[data-theme="dark"] .hero-logo,html[data-
 html[data-theme="dark"] .theme-toggle{display:none}
 }
 </style>
+<style>
+/* بحث الموقع في الترويسة */
+.search-toggle{flex:none;height:44px;padding:0 16px;display:inline-flex;align-items:center;justify-content:center;background:transparent;border:1px solid var(--line);border-radius:999px;color:var(--ink);font-size:15px;line-height:1;cursor:pointer;font-family:inherit}
+.search-toggle:hover{border-color:var(--ink)}
+.theme-row .search-toggle{margin-inline-start:10px}
+.site-search{display:none;max-width:1060px;margin:0 auto;padding:2px 22px 14px;gap:10px}
+.site-search.open{display:flex}
+.site-search input{flex:1;min-width:0;min-height:44px;padding:8px 14px;background:var(--paper2);border:1px solid var(--line);border-radius:8px;color:var(--ink);font-family:inherit;font-size:16px}
+.site-search button{flex:none;min-height:44px;padding:8px 22px;background:var(--ink);color:var(--paper);border:1px solid var(--ink);border-radius:8px;cursor:pointer;font-family:inherit;font-size:15px}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
 <main class="links-main" id="main" tabindex="-1">
-  <div class="theme-row"><button class="theme-toggle" type="button" aria-label="الوضع الداكن" title="الوضع الداكن">☾</button></div>
+  <div class="theme-row"><button class="theme-toggle" type="button" aria-label="الوضع الداكن" title="الوضع الداكن">☾</button><button class="search-toggle" type="button" aria-label="بحث في الموقع" aria-expanded="false" aria-controls="site-search">بحث</button></div>
+  <form class="site-search" id="site-search" action="search.html" method="get" role="search">
+    <input type="text" name="q" placeholder="ابحث في الموقع…" aria-label="بحث في الموقع">
+    <button type="submit">بحث</button>
+  </form>
   <img class="links-logo" src="logo-small.svg" alt="">
   <h1 class="sr-only">مازن الطاهر</h1>
   <p class="links-role">مدير نجاح العملاء | كاتب ومحرِّر ومدير مشاريع</p>
@@ -128,5 +142,6 @@ html[data-theme="dark"] .theme-toggle{display:none}
 </footer>
 <script data-goatcounter="https://iimazin.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>(function(){var b=document.querySelector('.theme-toggle');if(!b){return}function s(){var d=document.documentElement.dataset.theme==='dark';b.textContent=d?'☀':'☾';var l=d?'الوضع الفاتح':'الوضع الداكن';b.setAttribute('aria-label',l);b.title=l;var m=document.querySelector('meta[name="theme-color"]');if(m){m.setAttribute('content',d?'#161513':'#F7F5F0')}}b.addEventListener('click',function(){var n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}s()});s()})();</script>
+<script>(function(){var t=document.querySelector('.search-toggle'),f=document.getElementById('site-search');if(!t||!f){return}function shut(){f.classList.remove('open');t.setAttribute('aria-expanded','false')}t.addEventListener('click',function(){var o=f.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');if(o){var i=f.querySelector('input');if(i){i.focus()}}});document.addEventListener('keydown',function(e){if((e.key==='Escape'||e.key==='Esc')&&f.classList.contains('open')){shut();t.focus()}});})();</script>
 </body>
 </html>

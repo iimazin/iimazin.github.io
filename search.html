@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="theme-color" content="#F7F5F0">
+<script>(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}var m=document.querySelector('meta[name="theme-color"]');if(m){m.setAttribute('content',document.documentElement.dataset.theme==='dark'?'#161513':'#F7F5F0')}})();</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بحث في الموقع — مازن الطاهر</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="logo-small.svg">
+<style>
+:root{--ink:#111111;--paper:#F7F5F0;--paper2:#FFFFFF;--muted:#6B675F;--line:#DDD8CE;--soft:#EFECE5}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:400;line-height:1.9;font-size:16.5px}
+h1,h2,h3{font-family:'Amiri',serif;font-weight:700;line-height:1.5}
+a{color:var(--ink)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;background:rgba(247,245,240,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:50}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none}
+.mark{width:38px;height:38px;background:var(--ink);color:var(--paper);display:flex;align-items:center;justify-content:center;font-family:'Amiri',serif;font-size:22px;line-height:1;padding-top:4px}.logo-mark{height:46px;width:auto;display:block}
+.brand span{font-family:'Amiri',serif;font-weight:700;font-size:20px}
+.nav nav{display:flex;gap:26px}
+.nav nav a{text-decoration:none;font-size:15px;color:var(--muted)}
+.nav nav a:hover{color:var(--ink)}
+.menu-btn{display:none;background:none;border:0;cursor:pointer;color:var(--ink);font-size:25px;line-height:1;width:44px;height:44px;align-items:center;justify-content:center;padding:0}
+@media(max-width:640px){.menu-btn{display:flex}.nav{flex-wrap:wrap;height:auto;min-height:64px}.nav nav{display:none;width:100%;flex-direction:column;gap:0;padding:4px 0 12px}.nav nav.open{display:flex}.nav nav a{padding:9px 2px;font-size:16px;border-top:1px solid var(--line)}}
+footer{padding:28px 0 36px;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid var(--line);margin-top:70px}
+.art-head{padding:64px 0 26px;border-bottom:1px solid var(--line);margin-bottom:34px}
+.art-head .tag{display:inline-block;background:var(--ink);color:var(--paper);font-size:13px;padding:2px 14px;margin-bottom:14px}
+.art-head h1{font-size:40px;line-height:1.5}
+.art-head .byline{color:var(--muted);margin-top:8px;font-size:15px}
+.art-body{max-width:820px}
+.art-body p{margin-bottom:18px;font-size:17px;line-height:2.05;color:#211F1B}
+.art-body ul{margin:0 0 18px;padding-inline-start:22px}
+.art-body li{font-size:16.5px;line-height:1.95;color:#211F1B;margin-bottom:6px}
+.backlinks{max-width:820px;margin-top:46px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 24px;text-decoration:none;font-size:15.5px;border:1px solid var(--ink)}
+.btn.dark{background:var(--ink);color:var(--paper)}
+.btn:hover{opacity:.85}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}</style>
+<style>
+.skip-link{position:absolute;top:-60px;inset-inline-start:14px;z-index:300;background:var(--ink);color:var(--paper);padding:10px 20px;text-decoration:none;font-size:15px}
+.skip-link:focus{top:10px;color:var(--paper)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.contact-box :focus-visible{outline-color:var(--paper)}
+</style>
+<style>
+/* زر تبديل المظهر والوضع الداكن */
+.theme-toggle{flex:none;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;background:transparent;border:1px solid var(--line);border-radius:999px;color:var(--ink);font-size:19px;line-height:1;cursor:pointer;font-family:inherit}
+.theme-toggle:hover{border-color:var(--ink)}
+.theme-row{display:flex;justify-content:flex-start;margin-bottom:12px}
+footer a{color:inherit}
+html[data-theme="dark"]{--ink:#F0EDE6;--paper:#161513;--paper2:#1F1D1A;--muted:#B8B2A6;--line:#3A372F;--soft:#26231F}
+html[data-theme="dark"] header{background:rgba(22,21,19,.94)}
+html[data-theme="dark"] .logo-mark,html[data-theme="dark"] .hero-logo,html[data-theme="dark"] .links-logo{background:#F7F5F0;border-radius:10px;padding:4px 7px}
+html[data-theme="dark"] .art-body p,html[data-theme="dark"] .art-body li{color:#F0EDE6}
+html[data-theme="dark"] .card p,html[data-theme="dark"] .card ul li,html[data-theme="dark"] .footnotes li,html[data-theme="dark"] .job p,html[data-theme="dark"] .subjob p,html[data-theme="dark"] .note{color:#D9D4C9}
+html[data-theme="dark"] .read-time,html[data-theme="dark"] .rt{color:#B8B2A6}
+html[data-theme="dark"] .hero .intro{color:#F0EDE6}
+html[data-theme="dark"] .share-bar a,html[data-theme="dark"] .share-bar button{border-color:#B8B2A6;color:#F0EDE6}
+html[data-theme="dark"] .share-bar a:hover,html[data-theme="dark"] .share-bar button:hover{background:#F0EDE6;color:#161513}
+html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"]{background:#1F1D1A!important;border-color:#3A372F!important;color:#F0EDE6}
+html[data-theme="dark"] section.newsletter .formkit-form[data-uid="154c2bd08a"]{background:#1F1D1A!important;border-color:#3A372F!important}
+html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"] .formkit-input{background:#161513;color:#F0EDE6;border-color:#3A372F}
+html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"] .formkit-input::placeholder{color:#B8B2A6}
+html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"] .formkit-input:focus{outline-color:#F0EDE6;border-color:#F0EDE6}
+html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"] .formkit-submit,html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"] .formkit-button{background:#F0EDE6!important;color:#161513!important;border-color:#F0EDE6}
+html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"] .formkit-submit:hover{background:#D9D4C9!important}
+html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"] .formkit-alert{background:#26231F;border-color:#3A372F;color:#F0EDE6}
+html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"] .formkit-alert-success{background:#143327;border-color:#10BF7A;color:#8FE3B8}
+html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"] .formkit-alert-error{background:#3A2015;border-color:#F2643B;color:#F5A68C}
+html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"] .formkit-powered-by-convertkit-container{background-color:transparent}
+@media print{
+html[data-theme="dark"]{--ink:#111111;--paper:#FFFFFF;--paper2:#FFFFFF;--muted:#6B675F;--line:#DDD8CE;--soft:#EFECE5}
+html[data-theme="dark"] header{background:#fff}
+html[data-theme="dark"] .logo-mark,html[data-theme="dark"] .hero-logo,html[data-theme="dark"] .links-logo{background:transparent;padding:0}
+html[data-theme="dark"] .theme-toggle{display:none}
+}
+</style>
+<style>
+.search-form{display:flex;gap:10px;max-width:720px;margin-bottom:26px}
+.search-form input{flex:1;min-width:0;min-height:48px;padding:10px 14px;background:var(--paper2);border:1px solid var(--line);border-radius:8px;color:var(--ink);font-family:inherit;font-size:16px}
+.search-form button{flex:none;min-height:48px;padding:10px 26px;background:var(--ink);color:var(--paper);border:1px solid var(--ink);border-radius:8px;cursor:pointer;font-family:inherit;font-size:15.5px}
+.sr-count{color:var(--muted);font-size:14.5px;margin-bottom:14px}
+.sr-item{display:block;background:var(--paper2);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin-bottom:12px;text-decoration:none}
+.sr-item:hover{border-color:var(--ink)}
+.sr-item h3{font-size:19px;margin-bottom:2px}
+.sr-sec{color:var(--muted);font-size:13px}
+.sr-snip{color:var(--muted);font-size:14.5px;line-height:1.9;margin-top:6px}
+.sr-snip mark{background:var(--soft);color:var(--ink);padding:0 2px;border-radius:3px}
+html[data-theme="dark"] .sr-snip mark{background:#3A372F;color:#F0EDE6}
+.sr-empty{color:var(--muted);font-size:16px}
+</style>
+<style>
+/* بحث الموقع في الترويسة */
+.search-toggle{flex:none;height:44px;padding:0 16px;display:inline-flex;align-items:center;justify-content:center;background:transparent;border:1px solid var(--line);border-radius:999px;color:var(--ink);font-size:15px;line-height:1;cursor:pointer;font-family:inherit}
+.search-toggle:hover{border-color:var(--ink)}
+.theme-row .search-toggle{margin-inline-start:10px}
+.site-search{display:none;max-width:1060px;margin:0 auto;padding:2px 22px 14px;gap:10px}
+.site-search.open{display:flex}
+.site-search input{flex:1;min-width:0;min-height:44px;padding:8px 14px;background:var(--paper2);border:1px solid var(--line);border-radius:8px;color:var(--ink);font-family:inherit;font-size:16px}
+.site-search button{flex:none;min-height:44px;padding:8px 22px;background:var(--ink);color:var(--paper);border:1px solid var(--ink);border-radius:8px;cursor:pointer;font-family:inherit;font-size:15px}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><img class="logo-mark" src="logo-small.svg" alt=""><span class="sr-only">مازن الطاهر</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="القائمة">&#9776;</button>
+    <nav id="site-nav">
+      <a href="index.html">الصفحة الرئيسة</a>
+      <a href="works.html">أعمالي الكتابية</a>
+      <a href="articles.html">مقالاتي</a>
+      <a href="index.html#services">خدماتي</a>
+      <a href="index.html#experience">خبراتي</a>
+      <a href="contact.html">تواصل</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="الوضع الداكن" title="الوضع الداكن">☾</button>
+    <button class="search-toggle" type="button" aria-label="بحث في الموقع" aria-expanded="false" aria-controls="site-search">بحث</button>
+  </div>
+  <form class="site-search" id="site-search" action="search.html" method="get" role="search">
+    <input type="text" name="q" placeholder="ابحث في الموقع…" aria-label="بحث في الموقع">
+    <button type="submit">بحث</button>
+  </form>
+</header>
+<div class="wrap" id="main" tabindex="-1">
+  <div class="art-head">
+    <h1>بحث في الموقع</h1>
+    <div class="byline">ابحث في كل صفحات الموقع: الأعمال والمقالات والملخصات والتعريفات</div>
+  </div>
+  <form class="search-form" action="search.html" method="get" role="search">
+    <input type="text" id="sq" name="q" placeholder="ابحث في الموقع…" aria-label="بحث في الموقع">
+    <button type="submit">بحث</button>
+  </form>
+  <p class="sr-count" id="sr-count" hidden></p>
+  <div class="sr-list" id="sr-results"></div>
+  <p class="sr-empty" id="sr-empty" hidden>لا نتائج مطابقة</p>
+</div>
+<footer>
+  <div class="wrap">مازن الطاهر — Mazin Altaher © 2026 · الجيزة، مصر · <a href="feed.xml">خلاصة RSS</a></div>
+</footer>
+<script data-goatcounter="https://iimazin.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+(function(){var b=document.querySelector('.menu-btn'),n=document.getElementById('site-nav');if(!b||!n){return}b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');b.innerHTML=o?'&#10005;':'&#9776;';});n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.innerHTML='&#9776;';}});})();
+</script>
+<script>(function(){var b=document.querySelector('.theme-toggle');if(!b){return}function s(){var d=document.documentElement.dataset.theme==='dark';b.textContent=d?'☀':'☾';var l=d?'الوضع الفاتح':'الوضع الداكن';b.setAttribute('aria-label',l);b.title=l;var m=document.querySelector('meta[name="theme-color"]');if(m){m.setAttribute('content',d?'#161513':'#F7F5F0')}}b.addEventListener('click',function(){var n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}s()});s()})();</script>
+<script>
+(function(){
+var input=document.getElementById('sq'),list=document.getElementById('sr-results'),count=document.getElementById('sr-count'),empty=document.getElementById('sr-empty');
+function norm(s){return (s||'').replace(/[\u064B-\u065F\u0670]/g,'').replace(/\u0640/g,'').replace(/[إأآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').toLowerCase();}
+function normMap(s){var out='',map=[];for(var i=0;i<s.length;i++){var c=s.charAt(i);if(/[\u064B-\u065F\u0670\u0640]/.test(c)){continue}if(c==='إ'||c==='أ'||c==='آ'){c='ا'}else if(c==='ى'){c='ي'}else if(c==='ة'){c='ه'}c=c.toLowerCase();out+=c;map.push(i)}return{t:out,map:map}}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+var INDEX=null;
+function snippet(x,nq){
+  var nm=normMap(x);var ni=nm.t.indexOf(nq);
+  if(ni<0||nq.length===0){return esc(x.slice(0,180))+(x.length>180?'…':'')}
+  var a=nm.map[ni],b=nm.map[ni+nq.length-1]+1;
+  var s0=Math.max(0,a-60),s1=Math.min(x.length,b+100);
+  return (s0>0?'…':'')+esc(x.slice(s0,a))+'<mark>'+esc(x.slice(a,b))+'</mark>'+esc(x.slice(b,s1))+(s1<x.length?'…':'');
+}
+function run(q){
+  list.innerHTML='';
+  if(!INDEX){return}
+  q=(q||'').trim();
+  if(!q){count.hidden=true;empty.hidden=true;return}
+  var nq=norm(q);
+  var titleHits=[],bodyHits=[];
+  for(var i=0;i<INDEX.length;i++){var e=INDEX[i];
+    if(norm(e.t).indexOf(nq)>=0){titleHits.push(e)}
+    else if(norm(e.x).indexOf(nq)>=0){bodyHits.push(e)}
+  }
+  var all=titleHits.concat(bodyHits);
+  count.hidden=false;count.textContent='عدد النتائج: '+all.length;
+  empty.hidden=all.length>0;
+  for(var k=0;k<all.length;k++){var e2=all[k];
+    var a=document.createElement('a');a.className='sr-item';a.href=e2.u;
+    var inTitle=norm(e2.t).indexOf(nq)>=0;
+    var snip=inTitle?(esc(e2.x.slice(0,180))+(e2.x.length>180?'…':'')):snippet(e2.x,nq);
+    a.innerHTML='<h3>'+esc(e2.t)+'</h3><span class="sr-sec">'+esc(e2.s)+'</span><p class="sr-snip">'+snip+'</p>';
+    list.appendChild(a);
+  }
+}
+var q0='';
+try{q0=new URLSearchParams(location.search).get('q')||''}catch(e){}
+input.value=q0;
+fetch('search-index.json').then(function(r){return r.json()}).then(function(d){INDEX=d;run(q0)}).catch(function(){INDEX=[];run(q0)});
+input.addEventListener('input',function(){run(input.value);try{history.replaceState(null,'','?q='+encodeURIComponent(input.value))}catch(e){}});
+})();
+</script>
+<script>(function(){var t=document.querySelector('.search-toggle'),f=document.getElementById('site-search');if(!t||!f){return}function shut(){f.classList.remove('open');t.setAttribute('aria-expanded','false')}t.addEventListener('click',function(){var o=f.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');if(o){var i=f.querySelector('input');if(i){i.focus()}}});document.addEventListener('keydown',function(e){if((e.key==='Escape'||e.key==='Esc')&&f.classList.contains('open')){shut();t.focus()}});})();</script>
+</body>
+</html>
