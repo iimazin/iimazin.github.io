@@ -64,6 +64,18 @@ sup a{text-decoration:none;font-weight:700}
 .btn{display:inline-block;padding:10px 24px;text-decoration:none;font-size:15.5px;border:1px solid var(--ink)}
 .btn.dark{background:var(--ink);color:var(--paper)}
 .btn:hover{opacity:.85}
+
+.art-nav{max-width:820px;margin-top:38px;display:flex;justify-content:space-between;gap:14px}
+.art-nav a,.art-nav-ph{flex:1 1 0;max-width:49%}
+.art-nav a{display:block;padding:12px 20px;border:1px solid var(--line);background:var(--paper2);text-decoration:none}
+.art-nav a:hover{border-color:var(--ink)}
+.art-nav .nl{display:block;font-size:13px;color:var(--muted);margin-bottom:2px}
+.art-nav .nt{display:block;font-family:'Amiri',serif;font-weight:700;font-size:18px;line-height:1.55}
+.art-nav a.nx{text-align:left}
+.read-also{margin-top:54px}
+.read-also>h3{font-size:27px;margin-bottom:18px}
+.read-also .cards{grid-template-columns:1fr 1fr 1fr}
+@media(max-width:760px){.read-also .cards{grid-template-columns:1fr}}
 </style>
 <link rel="canonical" href="https://iimazin.github.io/articles/ittizan.html">
 <meta property="og:type" content="article">
@@ -115,6 +127,14 @@ sup a{text-decoration:none;font-weight:700}
   <div class="backlinks">
     <a class="btn dark" href="../articles.html">كل المقالات</a>
     <a class="btn" href="../index.html">الرئيسة</a>
+  </div>
+  <nav class="art-nav" aria-label="التنقل بين المقالات">
+    <a href="suwar.html"><span class="nl">→ السابق</span><span class="nt">عن صور العرض واللون الأسود</span></a>
+    <span class="art-nav-ph"></span>
+  </nav>
+  <div class="read-also">
+    <h3>اقرأ أيضًا</h3>
+    <div class="cards"><a class="card" href="shaker.html"><h3>تحقيق نسبة صورة تُنسب للأستاذ محمود شاكر</h3><p>تحقيق موثّق في نسبة صورة متداولة للشيخ محمود شاكر، بثلاثة طرق: ملامح الشكل، ومضمون التعليق المرفق، ومقارنة الخط.</p></a><a class="card" href="huruf.html"><h3>تاريخ الحروف العربية</h3><p>رحلة في نشأة الحروف العربية وتطور رسمها من المسمارية إلى الأبجدية، وانتشارها في لغات العالم، ومحاربة الاستعمار لها.</p></a><a class="card" href="rafei.html"><h3>طريقة الرافعي في التأليف والبحث</h3><p>كيف كان مصطفى صادق الرافعي يؤلّف كتبه ويبحث في مراجعه، في سبع مراحل بين البدء والنهاية.</p></a></div>
   </div>
 </div>
 

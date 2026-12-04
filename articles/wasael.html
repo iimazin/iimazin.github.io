@@ -64,6 +64,18 @@ sup a{text-decoration:none;font-weight:700}
 .btn{display:inline-block;padding:10px 24px;text-decoration:none;font-size:15.5px;border:1px solid var(--ink)}
 .btn.dark{background:var(--ink);color:var(--paper)}
 .btn:hover{opacity:.85}
+
+.art-nav{max-width:820px;margin-top:38px;display:flex;justify-content:space-between;gap:14px}
+.art-nav a,.art-nav-ph{flex:1 1 0;max-width:49%}
+.art-nav a{display:block;padding:12px 20px;border:1px solid var(--line);background:var(--paper2);text-decoration:none}
+.art-nav a:hover{border-color:var(--ink)}
+.art-nav .nl{display:block;font-size:13px;color:var(--muted);margin-bottom:2px}
+.art-nav .nt{display:block;font-family:'Amiri',serif;font-weight:700;font-size:18px;line-height:1.55}
+.art-nav a.nx{text-align:left}
+.read-also{margin-top:54px}
+.read-also>h3{font-size:27px;margin-bottom:18px}
+.read-also .cards{grid-template-columns:1fr 1fr 1fr}
+@media(max-width:760px){.read-also .cards{grid-template-columns:1fr}}
 </style>
 <link rel="canonical" href="https://iimazin.github.io/articles/wasael.html">
 <meta property="og:type" content="article">
@@ -120,6 +132,14 @@ sup a{text-decoration:none;font-weight:700}
   <div class="backlinks">
     <a class="btn dark" href="../articles.html">كل المقالات</a>
     <a class="btn" href="../index.html">الرئيسة</a>
+  </div>
+  <nav class="art-nav" aria-label="التنقل بين المقالات">
+    <a href="handasa.html"><span class="nl">→ السابق</span><span class="nt">هندسة الجمهور – أحمد فهمي</span></a>
+    <a class="nx" href="saytara.html"><span class="nl">التالي ←</span><span class="nt">السيطرة على الإعلام – نعوم تشومسكي</span></a>
+  </nav>
+  <div class="read-also">
+    <h3>اقرأ أيضًا</h3>
+    <div class="cards"><a class="card" href="wajiz.html"><h3>الوجيز في علوم القرآن العزيز – علي بن سليمان العبيد</h3><p>كتاب مدرسي وجيز يتناول عامة موضوعات علوم القرآن في أبواب مرتبة، في 540 صفحة.</p></a><a class="card" href="kunuz.html"><h3>كنوز رياض الصالحين – فريق علمي بإشراف د. حمد بن ناصر بن عبد الرحمن العمار</h3><p>من أوسع شروح رياض الصالحين، موسوعة في 22 مجلدًا بفريق علمي وإشراف حمد العمار.</p></a><a class="card" href="fusul.html"><h3>فصول في التفكير الموضوعي – د. عبد الكريم بكار</h3><p>الكتاب الأول من سلسلة «الرحلة إلى الذات»: ستة فصول في التفكير وطبيعته وبناء القرآن للعقل.</p></a></div>
   </div>
 </div>
 
