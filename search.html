@@ -131,7 +131,7 @@ html[data-theme="dark"] .sr-snip mark{background:#3A372F;color:#F0EDE6}
     <button class="search-toggle" type="button" aria-label="بحث في الموقع" aria-expanded="false" aria-controls="site-search">بحث</button>
   </div>
   <form class="site-search" id="site-search" action="search.html" method="get" role="search">
-    <input type="text" name="q" placeholder="ابحث في الموقع…" aria-label="بحث في الموقع">
+    <input type="text" name="q" placeholder="ابحث في الموقع… ( / )" aria-label="بحث في الموقع">
     <button type="submit">بحث</button>
   </form>
 </header>
@@ -141,7 +141,7 @@ html[data-theme="dark"] .sr-snip mark{background:#3A372F;color:#F0EDE6}
     <div class="byline">ابحث في كل صفحات الموقع: الأعمال والمقالات والملخصات والتعريفات</div>
   </div>
   <form class="search-form" action="search.html" method="get" role="search">
-    <input type="text" id="sq" name="q" placeholder="ابحث في الموقع…" aria-label="بحث في الموقع">
+    <input type="text" id="sq" name="q" placeholder="ابحث في الموقع… ( / )" aria-label="بحث في الموقع">
     <button type="submit">بحث</button>
   </form>
   <p class="sr-count" id="sr-count" hidden></p>
@@ -200,5 +200,6 @@ input.addEventListener('input',function(){run(input.value);try{history.replaceSt
 })();
 </script>
 <script>(function(){var t=document.querySelector('.search-toggle'),f=document.getElementById('site-search');if(!t||!f){return}function shut(){f.classList.remove('open');t.setAttribute('aria-expanded','false')}t.addEventListener('click',function(){var o=f.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');if(o){var i=f.querySelector('input');if(i){i.focus()}}});document.addEventListener('keydown',function(e){if((e.key==='Escape'||e.key==='Esc')&&f.classList.contains('open')){shut();t.focus()}});})();</script>
+<script>(function(){document.addEventListener('keydown',function(e){if(e.key!=='/'||e.ctrlKey||e.metaKey||e.altKey)return;var t=e.target;if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.tagName==='SELECT'||t.isContentEditable))return;e.preventDefault();var sq=document.getElementById('sq');if(sq){sq.focus();return}var f=document.getElementById('site-search');if(f){if(!f.classList.contains('open')){var b=document.querySelector('.search-toggle');if(b)b.click()}var i=f.querySelector('input');if(i)i.focus();return}var bf=document.querySelector('form[action$="search.html"] input[type="text"]');if(bf)bf.focus()});})();</script>
 </body>
 </html>
