@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
+<script>(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}})();</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>وسائل الإعلام والمجتمع: وجهة نظر نقدية – آرثر آسا بيرغر، ترجمة: صالح خليل أبو إصبع — مازن الطاهر</title>
@@ -115,6 +116,39 @@ sup a{text-decoration:none;font-weight:700}
   }
 }
 </script>
+<style>
+/* زر تبديل المظهر والوضع الداكن */
+.theme-toggle{flex:none;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;background:transparent;border:1px solid var(--line);border-radius:999px;color:var(--ink);font-size:19px;line-height:1;cursor:pointer;font-family:inherit}
+.theme-toggle:hover{border-color:var(--ink)}
+.theme-row{display:flex;justify-content:flex-start;margin-bottom:12px}
+footer a{color:inherit}
+html[data-theme="dark"]{--ink:#F0EDE6;--paper:#161513;--paper2:#1F1D1A;--muted:#B8B2A6;--line:#3A372F;--soft:#26231F}
+html[data-theme="dark"] header{background:rgba(22,21,19,.94)}
+html[data-theme="dark"] .logo-mark,html[data-theme="dark"] .hero-logo,html[data-theme="dark"] .links-logo{background:#F7F5F0;border-radius:10px;padding:4px 7px}
+html[data-theme="dark"] .art-body p,html[data-theme="dark"] .art-body li{color:#F0EDE6}
+html[data-theme="dark"] .card p,html[data-theme="dark"] .card ul li,html[data-theme="dark"] .footnotes li,html[data-theme="dark"] .job p,html[data-theme="dark"] .subjob p,html[data-theme="dark"] .note{color:#D9D4C9}
+html[data-theme="dark"] .read-time,html[data-theme="dark"] .rt{color:#B8B2A6}
+html[data-theme="dark"] .hero .intro{color:#F0EDE6}
+html[data-theme="dark"] .share-bar a,html[data-theme="dark"] .share-bar button{border-color:#B8B2A6;color:#F0EDE6}
+html[data-theme="dark"] .share-bar a:hover,html[data-theme="dark"] .share-bar button:hover{background:#F0EDE6;color:#161513}
+html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"]{background:#1F1D1A!important;border-color:#3A372F!important;color:#F0EDE6}
+html[data-theme="dark"] section.newsletter .formkit-form[data-uid="154c2bd08a"]{background:#1F1D1A!important;border-color:#3A372F!important}
+html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"] .formkit-input{background:#161513;color:#F0EDE6;border-color:#3A372F}
+html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"] .formkit-input::placeholder{color:#B8B2A6}
+html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"] .formkit-input:focus{outline-color:#F0EDE6;border-color:#F0EDE6}
+html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"] .formkit-submit,html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"] .formkit-button{background:#F0EDE6!important;color:#161513!important;border-color:#F0EDE6}
+html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"] .formkit-submit:hover{background:#D9D4C9!important}
+html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"] .formkit-alert{background:#26231F;border-color:#3A372F;color:#F0EDE6}
+html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"] .formkit-alert-success{background:#143327;border-color:#10BF7A;color:#8FE3B8}
+html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"] .formkit-alert-error{background:#3A2015;border-color:#F2643B;color:#F5A68C}
+html[data-theme="dark"] .formkit-form[data-uid="154c2bd08a"] .formkit-powered-by-convertkit-container{background-color:transparent}
+@media print{
+html[data-theme="dark"]{--ink:#111111;--paper:#FFFFFF;--paper2:#FFFFFF;--muted:#6B675F;--line:#DDD8CE;--soft:#EFECE5}
+html[data-theme="dark"] header{background:#fff}
+html[data-theme="dark"] .logo-mark,html[data-theme="dark"] .hero-logo,html[data-theme="dark"] .links-logo{background:transparent;padding:0}
+html[data-theme="dark"] .theme-toggle{display:none}
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
@@ -130,6 +164,7 @@ sup a{text-decoration:none;font-weight:700}
       <a href="../index.html#experience">خبراتي</a>
       <a href="../contact.html">تواصل</a>
     </nav>
+    <button class="theme-toggle" type="button" aria-label="الوضع الداكن" title="الوضع الداكن">☾</button>
   </div>
 </header>
 
@@ -175,12 +210,13 @@ sup a{text-decoration:none;font-weight:700}
 </div>
 
 <footer>
-  <div class="wrap">مازن الطاهر — Mazin Altaher © 2026 · الجيزة، مصر</div>
+  <div class="wrap">مازن الطاهر — Mazin Altaher © 2026 · الجيزة، مصر · <a href="../feed.xml">خلاصة RSS</a></div>
 </footer>
 <script>document.querySelectorAll('.copy-link').forEach(function(b){b.addEventListener('click',function(){var u=b.getAttribute('data-url');function done(){b.textContent='تم النسخ ✓';setTimeout(function(){b.textContent='نسخ الرابط'},2000)}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(done).catch(function(){fallback()})}else{fallback()}function fallback(){var ta=document.createElement('textarea');ta.value=u;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done()}catch(e){}document.body.removeChild(ta)}})});</script>
 <script data-goatcounter="https://iimazin.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
 (function(){var b=document.querySelector('.menu-btn'),n=document.getElementById('site-nav');if(!b||!n){return}b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');b.innerHTML=o?'&#10005;':'&#9776;';});n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.innerHTML='&#9776;';}});})();
 </script>
+<script>(function(){var b=document.querySelector('.theme-toggle');if(!b){return}function s(){var d=document.documentElement.dataset.theme==='dark';b.textContent=d?'☀':'☾';var l=d?'الوضع الفاتح':'الوضع الداكن';b.setAttribute('aria-label',l);b.title=l}b.addEventListener('click',function(){var n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}s()});s()})();</script>
 </body>
 </html>
