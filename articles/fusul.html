@@ -122,6 +122,10 @@ sup a{text-decoration:none;font-weight:700}
 /* زر تبديل المظهر والوضع الداكن */
 .theme-toggle{flex:none;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;background:transparent;border:1px solid var(--line);border-radius:999px;color:var(--ink);font-size:19px;line-height:1;cursor:pointer;font-family:inherit}
 .theme-toggle:hover{border-color:var(--ink)}
+.theme-toggle svg{width:19px;height:19px;display:block}
+.theme-toggle .icon-sun{display:none}
+html[data-theme="dark"] .theme-toggle .icon-moon{display:none}
+html[data-theme="dark"] .theme-toggle .icon-sun{display:block}
 .theme-row{display:flex;justify-content:flex-start;margin-bottom:12px}
 footer a{color:inherit}
 html[data-theme="dark"]{--ink:#F0EDE6;--paper:#161513;--paper2:#1F1D1A;--muted:#B8B2A6;--line:#3A372F;--soft:#26231F}
@@ -203,7 +207,7 @@ html[data-theme="dark"] .foot-logo-dark{display:block;height:64px;width:auto}
       <a href="../index.html#experience">خبراتي</a>
       <a href="../contact.html">تواصل</a>
     </nav>
-    <button class="theme-toggle" type="button" aria-label="الوضع الداكن" title="الوضع الداكن">☾</button>
+    <button class="theme-toggle" type="button" aria-label="الوضع الداكن" title="الوضع الداكن"><svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
     <button class="search-toggle" type="button" aria-label="بحث في الموقع" aria-expanded="false" aria-controls="site-search">بحث</button>
   </div>
   <form class="site-search" id="site-search" action="../search.html" method="get" role="search">
@@ -252,7 +256,7 @@ html[data-theme="dark"] .foot-logo-dark{display:block;height:64px;width:auto}
 <script>
 (function(){var b=document.querySelector('.menu-btn'),n=document.getElementById('site-nav');if(!b||!n){return}b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');b.innerHTML=o?'&#10005;':'&#9776;';});n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.innerHTML='&#9776;';}});})();
 </script>
-<script>(function(){var b=document.querySelector('.theme-toggle');if(!b){return}function s(){var d=document.documentElement.dataset.theme==='dark';b.textContent=d?'☀':'☾';var l=d?'الوضع الفاتح':'الوضع الداكن';b.setAttribute('aria-label',l);b.title=l;var m=document.querySelector('meta[name="theme-color"]');if(m){m.setAttribute('content',d?'#161513':'#F7F5F0')}}b.addEventListener('click',function(){var n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}s()});s()})();</script>
+<script>(function(){var b=document.querySelector('.theme-toggle');if(!b){return}function s(){var d=document.documentElement.dataset.theme==='dark';var l=d?'الوضع الفاتح':'الوضع الداكن';b.setAttribute('aria-label',l);b.title=l;var m=document.querySelector('meta[name="theme-color"]');if(m){m.setAttribute('content',d?'#161513':'#F7F5F0')}}b.addEventListener('click',function(){var n=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}s()});s()})();</script>
 <script>(function(){var t=document.querySelector('.search-toggle'),f=document.getElementById('site-search');if(!t||!f){return}function shut(){f.classList.remove('open');t.setAttribute('aria-expanded','false')}t.addEventListener('click',function(){var o=f.classList.toggle('open');t.setAttribute('aria-expanded',o?'true':'false');if(o){var i=f.querySelector('input');if(i){i.focus()}}});document.addEventListener('keydown',function(e){if((e.key==='Escape'||e.key==='Esc')&&f.classList.contains('open')){shut();t.focus()}});})();</script>
 <script>(function(){var bar=document.getElementById('read-progress');if(!bar){return}var btn=document.getElementById('to-top');function upd(){var h=document.documentElement;var max=h.scrollHeight-window.innerHeight;var y=window.scrollY||h.scrollTop||0;var p=max>0?y/max:0;if(p>1){p=1}if(p<0){p=0}bar.style.width=(p*100)+'%';if(btn){if(y>600){btn.classList.add('show')}else{btn.classList.remove('show')}}}if(btn){btn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})})}window.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd()})();</script>
 <script>(function(){document.addEventListener('keydown',function(e){if(e.key!=='/'||e.ctrlKey||e.metaKey||e.altKey)return;var t=e.target;if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.tagName==='SELECT'||t.isContentEditable))return;e.preventDefault();var sq=document.getElementById('sq');if(sq){sq.focus();return}var f=document.getElementById('site-search');if(f){if(!f.classList.contains('open')){var b=document.querySelector('.search-toggle');if(b)b.click()}var i=f.querySelector('input');if(i)i.focus();return}var bf=document.querySelector('form[action$="search.html"] input[type="text"]');if(bf)bf.focus()});})();</script>
